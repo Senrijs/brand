@@ -48,3 +48,7 @@
 ## フォント
 
 ワードマークは JetBrains Mono ExtraBold(SIL Open Font License 1.1)をアウトライン化したものです。
+
+## pr-assets
+
+`pr-assets/senri-<番号>/` は、Senrijs/Senri の PR の本文に載せている画像です(<番号> は PR の番号)。
